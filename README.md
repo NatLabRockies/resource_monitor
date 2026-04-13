@@ -65,9 +65,9 @@ Refer to `rmon collect --help` to see all options.
 
 ### CLI tool to start a process and monitor its resource utilization
 ```
-$ rmon monitor-process -i1 --plots python my_script.py ARGS [OPTIONS]
+$ rmon monitor-process -i1 --plots -- python my_script.py ARGS [OPTIONS]
 ```
-Use the stame steps above to view results.
+Use the same steps above to view results.
 
 ### CLI tool to monitor resource utilization with dynamic changes
 This command will monitor CPU, memory, and disk utilization every second. It will present user
