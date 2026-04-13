@@ -67,14 +67,14 @@ from rmon.models import (
 )
 @click.option(
     "--children/--no-children",
-    default=False,
+    default=True,
     is_flag=True,
     show_default=True,
     help="Aggregate child process utilization.",
 )
 @click.option(
     "--recurse-children/--no-recurse-children",
-    default=False,
+    default=True,
     is_flag=True,
     show_default=True,
     help="Search for all child processes recursively.",
@@ -276,14 +276,14 @@ def collect(
 )
 @click.option(
     "--children/--no-children",
-    default=False,
+    default=True,
     is_flag=True,
     show_default=True,
     help="Aggregate child process utilization.",
 )
 @click.option(
     "--recurse-children/--no-recurse-children",
-    default=False,
+    default=True,
     is_flag=True,
     show_default=True,
     help="Search for all child processes recursively.",
@@ -353,7 +353,7 @@ def monitor_process(
 
     \b
     Example:
-    rmon monitor-process --plots python my_script.py ARGS [OPTIONS]
+    rmon monitor-process --plots -- python my_script.py ARGS [OPTIONS]
     """
     output.mkdir(exist_ok=True)
     db_file = output / f"{name}.sqlite"
